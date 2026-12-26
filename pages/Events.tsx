@@ -1,7 +1,7 @@
 import React from 'react';
 import { EVENTS } from '../constants';
 import { SectionTitle, Card, Button } from '../components/UI';
-import { Calendar, Clock, MapPin } from 'lucide-react';
+import { Calendar } from 'lucide-react';
 
 export const Events: React.FC = () => {
   const upcomingEvents = EVENTS.filter(e => e.type === 'Upcoming');

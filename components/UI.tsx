@@ -58,11 +58,14 @@ export const GridBackground: React.FC = () => (
   <div className="absolute inset-0 bg-grid-pattern bg-[length:30px_30px] md:bg-[length:40px_40px] opacity-40 pointer-events-none -z-10" />
 );
 
-export const Card: React.FC<{ children: React.ReactNode; className?: string }> = ({ children, className = '' }) => (
-  <motion.div 
-    whileHover={{ y: -5 }}
-    className={`bg-white rounded-xl shadow-lg border border-gray-100 overflow-hidden ${className}`}
-  >
-    {children}
-  </motion.div>
-);
+export const Card: React.FC<{ children: React.ReactNode; className?: string }> = ({ children, className = '' }) => {
+  const hasBg = /\bbg-/.test(className);
+  return (
+    <motion.div
+      whileHover={{ y: -5 }}
+      className={`${hasBg ? '' : 'bg-white '}rounded-xl shadow-lg border border-gray-100 overflow-hidden ${className}`}
+    >
+      {children}
+    </motion.div>
+  );
+};

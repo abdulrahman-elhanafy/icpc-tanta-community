@@ -3,7 +3,8 @@ import {
   HashRouter as Router,
   Routes,
   Route,
-  ScrollRestoration,
+  Navigate,
+  useLocation,
 } from "react-router-dom";
 import { Layout } from "./components/Layout";
 import { Home } from "./pages/Home";
@@ -14,10 +15,7 @@ import { Training } from "./pages/Training";
 import { Roadmaps } from "./pages/Roadmaps";
 
 const ScrollToTop = () => {
-  const { pathname } = React.useMemo(
-    () => ({ pathname: window.location.hash }),
-    [],
-  );
+  const { pathname } = useLocation();
 
   React.useEffect(() => {
     window.scrollTo(0, 0);
@@ -40,6 +38,7 @@ const App: React.FC = () => {
           <Route path="roadmaps" element={<Roadmaps />} />
           {/* Fallback for Join Us to Home for now, or a specific form page */}
           <Route path="join" element={<Home />} />
+          <Route path="*" element={<Navigate to="/" replace />} />
         </Route>
       </Routes>
     </Router>

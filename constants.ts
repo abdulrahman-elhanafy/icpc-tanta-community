@@ -1,7 +1,8 @@
 import { TeamMember, Event, RoadmapItem, Sponsor } from './types';
-import Sponser1 from './public/images/FocusZone.png';
-import Sponser2 from './public/images/OCM.png';
-import Sponser3 from './public/images/Watchly.png';
+
+const Sponser1 = `${import.meta.env.BASE_URL}images/FocusZone.png`;
+const Sponser2 = `${import.meta.env.BASE_URL}images/OCM.png`;
+const Sponser3 = `${import.meta.env.BASE_URL}images/Watchly.png`;
 
 // Generate 30 mock team members
 export const TEAM_MEMBERS: TeamMember[] = Array.from({ length: 30 }, (_, i) => {

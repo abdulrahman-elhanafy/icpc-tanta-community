@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { ArrowRight, Terminal, Users, Calendar, Trophy } from 'lucide-react';
+import { Terminal, Users, Calendar, Trophy } from 'lucide-react';
 import { Button, SectionTitle, GridBackground, Card } from '../components/UI';
 import { SPONSORS } from '../constants';
 

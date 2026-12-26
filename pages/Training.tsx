@@ -1,6 +1,6 @@
 import React from "react";
 import { SectionTitle, Card, Button } from "../components/UI";
-import { Code2, Cpu, BookOpen, Video } from "lucide-react";
+import { Code2, Cpu, Video } from "lucide-react";
 
 export const Training: React.FC = () => {
     return (
@@ -100,29 +100,29 @@ export const Training: React.FC = () => {
 
                 {/* Features Grid */}
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8 mt-16 md:mt-24">
-                    <Card className="p-6 md:p-8 bg-gray-900">
+                    <Card className="p-6 md:p-8 bg-gray-900 border-gray-800">
                         <Code2 className="mb-4 text-icpc-yellow" size={40} />
-                        <h3 className="text-xl font-bold mb-2">Hands-on Coding
+                        <h3 className="text-xl font-bold mb-2 text-white">Hands-on Coding
                         </h3>
-                        <p className="text-gray-400 text-sm md:text-base">
+                        <p className="text-gray-300 text-sm md:text-base">
                             Every session includes a practice contest to apply
                             what you learned.
                         </p>
                     </Card>
-                    <Card className="p-6 md:p-8 bg-icpc-blue">
-                        <Cpu className="text-icpc-blue mb-4" size={40} />
-                        <h3 className="text-xl font-bold mb-2">Online Judge</h3>
-                        <p className="text-gray-600 text-sm md:text-base">
+                    <Card className="p-6 md:p-8 bg-icpc-blue border-icpc-blue">
+                        <Cpu className="text-white mb-4" size={40} />
+                        <h3 className="text-xl font-bold mb-2 text-white">Online Judge</h3>
+                        <p className="text-blue-100 text-sm md:text-base">
                             Access our private group on Codeforces for exclusive
                             problem sets.
                         </p>
                     </Card>
-                    <Card className="p-6 md:p-8 bg-gray border border-gray-200">
+                    <Card className="p-6 md:p-8 bg-gray-100 border border-gray-200">
                         <Video className="mb-4 text-icpc-yellow" size={40} />
-                        <h3 className="text-xl font-bold mb-2">
+                        <h3 className="text-xl font-bold mb-2 text-gray-900">
                             Recorded Sessions
                         </h3>
-                        <p className="text-gray-400 text-sm md:text-base">
+                        <p className="text-gray-600 text-sm md:text-base">
                             Missed a class? Watch high-quality recordings of all
                             lectures.
                         </p>

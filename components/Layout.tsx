@@ -3,7 +3,7 @@ import { NavLink, Outlet, useLocation, Link } from 'react-router-dom';
 import { Menu, X, Facebook, Linkedin, Mail } from 'lucide-react';
 import { NAV_LINKS } from '../constants';
 import { Button } from './UI';
-import logo2 from '../public/images/Logo.png';
+const logo2 = `${import.meta.env.BASE_URL}images/logo.png`;
 
 export const Navbar: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -129,11 +129,11 @@ export const Footer: React.FC = () => {
                 </NavLink>
               </li>
               <li>
-                <NavLink
-                  to="/contact"
+                <a
+                  href="mailto:abdulrahman.elhanafy.dev@gmail.com"
                   className="hover:text-icpc-blue">
                   Contact
-                </NavLink>
+                </a>
               </li>
             </ul>
           </div>
@@ -178,14 +178,16 @@ export const Footer: React.FC = () => {
             </h3>
             <div className="flex space-x-4">
               <a
-                href="http://facebook.com/acm.tanta.community"
+                href="https://facebook.com/acm.tanta.community"
                 target="_blank"
+                rel="noopener noreferrer"
                 className="w-10 h-10 rounded-full bg-blue-50 text-icpc-blue flex items-center justify-center hover:bg-icpc-blue hover:text-white transition-colors">
                 <Facebook size={20} />
               </a>
               <a
                 href="https://www.linkedin.com/company/106583280/"
                 target="_blank"
+                rel="noopener noreferrer"
                 className="w-10 h-10 rounded-full bg-blue-50 text-icpc-blue flex items-center justify-center hover:bg-icpc-blue hover:text-white transition-colors">
                 <Linkedin size={20} />
               </a>

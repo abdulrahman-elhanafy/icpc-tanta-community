@@ -2,7 +2,6 @@ import React, { useState, useMemo } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { TEAM_MEMBERS } from '../constants';
 import { SectionTitle, Card, GridBackground } from '../components/UI';
-import { TeamMember } from '../types';
 
 export const Team: React.FC = () => {
   const [activeTab, setActiveTab] = useState<string>('All');
